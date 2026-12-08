@@ -12,7 +12,7 @@ const server = http.createServer((req, res) => {
     res.end(JSON.stringify({
         message: "Hello from my DevOps GitOps project!",
         status: "Running",
-        version: "1.1"
+        version: "1.2"
     }));
 });
 
